@@ -1,0 +1,6 @@
+.result,.preview{max-width:540px;margin:0 0 24px;border-radius:16px;background:#fff;color:#202124;overflow:hidden}
+.result{padding:20px}
+.result__url{font-size:.85rem;color:#4d5156}
+.result__title{margin:4px 0;font-size:1.25rem;color:#1a0dab}
+.preview__image{display:grid;place-items:center;height:170px;font-size:90px;background:linear-gradient(135deg,#ffcf5c,#bc4c00)}
+.preview__body{display:grid;gap:4px;padding:16px 20px}
